@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<title>এআই অনুবাদ · বাংলা উইকিপিডিয়া</title>
+<style>
+:root{color-scheme:light dark;--color-base:#202122;--color-subtle:#54595d;--color-destructive:#d33;--background-color-base:#fff;--border-color-base:#a2a9b1}
+@media (prefers-color-scheme:dark){:root{--color-base:#eaecf0;--color-subtle:#a2a9b1;--color-destructive:#fd7865;--background-color-base:#101418;--border-color-base:#54595d}}
+html,body{margin:0;background:var(--background-color-base);color:var(--color-base);font-family:"Noto Sans Bengali","Hind Siliguri",system-ui,sans-serif}
+#app{max-width:640px;margin:0 auto;padding:16px}
+#app h1{font-size:22px;margin:4px 0 8px;color:#36c}
+#app label{display:block;font-weight:bold;margin-top:8px}
+#app textarea{box-sizing:border-box;width:100%;font-family:monospace;font-size:13px;background:var(--background-color-base);color:inherit;border:1px solid var(--border-color-base)}
+#aian-bar{margin-top:14px;padding:10px 12px;border:1px solid #36c;border-radius:4px}
+#aian-bar.err{border-color:var(--color-destructive)}
+#aian-bar .track{height:8px;background:rgba(51,102,204,.15);border-radius:4px;overflow:hidden;margin:6px 0 4px}
+#aian-bar .fill{height:100%;width:0;background:#36c;border-radius:4px;transition:width .4s}
+#aian-bar .fill.ind{width:30%;animation:aianmove 1.3s linear infinite}
+#aian-bar.err .fill{background:var(--color-destructive);width:100%}
+#aian-bar .row{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+@keyframes aianmove{from{margin-left:-30%}to{margin-left:100%}}
+</style>
+</head>
+<body>
+<main id="app"><p>লোড হচ্ছে…</p></main>
+<script src="app.js?v=20.12.7"></script>
+</body>
+</html>
